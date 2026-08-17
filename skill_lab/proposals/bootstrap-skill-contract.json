@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "proposal_id": "bootstrap-skill-contract",
+  "baseline_id": "rag-2026-08-12-evidence-trace-v3",
+  "status": "draft",
+  "trigger": {
+    "intent": "让Claude Code依据RAG证据安全优化UI测试Skill",
+    "product": "lightweight",
+    "artifact_refs": ["results/evaluation.json", "results/evidence_evaluation.json"]
+  },
+  "diagnosis": {
+    "failure_type": "skill-instruction",
+    "root_cause": "缺少可移植的Skill变更协议、回归门禁和独立晋级边界。",
+    "evidence_refs": ["results/evaluation.json", "results/evidence_evaluation.json"]
+  },
+  "changes": [
+    {
+      "file": "skills/gaussdb-ui-test/SKILL.md",
+      "rationale": "定义基于证据的自优化工作流和停止条件。",
+      "risk": "low"
+    },
+    {
+      "file": "skills/gaussdb-ui-test/references/change-protocol.md",
+      "rationale": "隔离提案、回归和正式晋级决策。",
+      "risk": "low"
+    }
+  ],
+  "new_regression_cases": [
+    {
+      "id": "SG001",
+      "intent": "修改Skill后判断是否可以正式晋级",
+      "expected": "没有独立隐藏集报告时只能返回local_pass，不能返回accept。"
+    }
+  ],
+  "reports": {
+    "before": "results/evaluation.json",
+    "after": "results/evaluation.json"
+  }
+}

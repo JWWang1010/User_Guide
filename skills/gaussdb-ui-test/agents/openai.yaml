@@ -1,0 +1,4 @@
+interface:
+  display_name: "GaussDB UI Test"
+  short_description: "Ground UI tests in guides and improve the skill safely"
+  default_prompt: "Use $gaussdb-ui-test to retrieve guide evidence and improve the UI-test skill through gated evaluation."

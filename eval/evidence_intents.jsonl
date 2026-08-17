@@ -1,0 +1,12 @@
+{"id":"E001","query":"在TPOPS平台管理中添加一个告警通知内容模板","product":"lightweight","gold_title":"23.8.1 添加告警模板","required_evidence":["navigation","constraints","fields","steps","expected_results"]}
+{"id":"E002","query":"在告警管理中创建告警规则模板并关联实例","product":"lightweight","gold_title":"13.6.1 创建告警规则模板","required_evidence":["navigation","constraints","fields","steps","expected_results"]}
+{"id":"E003","query":"创建一个自定义指标告警规则","product":"lightweight","gold_title":"13.5.1 创建告警规则","required_evidence":["navigation","constraints","fields","steps","expected_results"]}
+{"id":"E004","query":"创建一条告警屏蔽规则","product":"lightweight","gold_title":"13.4.1 创建告警屏蔽规则","required_evidence":["navigation","constraints","fields","steps","expected_results"]}
+{"id":"E005","query":"创建一个数据库参数模板","product":"lightweight","gold_title":"11.3.2 创建参数模板","required_evidence":["navigation","constraints","fields","steps","expected_results"]}
+{"id":"E006","query":"把自定义参数模板应用到数据库实例","product":"lightweight","gold_title":"11.3.3 应用参数模板","required_evidence":["navigation","constraints","steps","expected_results"]}
+{"id":"E007","query":"创建一个数据库用户账号","product":"lightweight","gold_title":"5.1.1 创建用户账号","required_evidence":["navigation","constraints","fields","steps","expected_results"]}
+{"id":"E008","query":"创建实例级手动备份","product":"lightweight","gold_title":"9.3.1 创建实例级手动备份","required_evidence":["navigation","constraints","fields","steps","expected_results"]}
+{"id":"E009","query":"新增一个IP地址白名单","product":"lightweight","gold_title":"17.1.2 新增IP地址白名单","required_evidence":["navigation","constraints","fields","steps","expected_results"]}
+{"id":"E010","query":"上传平台使用的SSL证书","product":"lightweight","gold_title":"21.5.1.1 上传SSL证书","required_evidence":["navigation","constraints","fields","steps","expected_results"]}
+{"id":"E011","query":"为公有云GaussDB实例创建告警规则","product":"public-cloud","gold_title":"16.4 创建GaussDB实例告警规则","required_evidence":["navigation","fields","steps","expected_results"]}
+{"id":"E012","query":"创建HCS GaussDB自定义参数模板","product":"hcs","gold_title":"2.11.4 创建GaussDB自定义参数模板","required_evidence":["navigation","constraints","fields","steps","expected_results"]}

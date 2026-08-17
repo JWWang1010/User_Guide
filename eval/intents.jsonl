@@ -1,0 +1,80 @@
+{"id":"L001","query":"在TPOPS平台管理中添加一个告警通知内容模板","product":"lightweight","gold_title":"23.8.1 添加告警模板","group":"alarm-template"}
+{"id":"L002","query":"复制已有的外发告警模板","product":"lightweight","gold_title":"23.8.2 复制告警模板","group":"alarm-template"}
+{"id":"L003","query":"修改自建的告警内容模板","product":"lightweight","gold_title":"23.8.3 编辑告警模板","group":"alarm-template"}
+{"id":"L004","query":"删除没有被使用的自建告警模板","product":"lightweight","gold_title":"23.8.4 删除告警模板","group":"alarm-template"}
+{"id":"L005","query":"在告警管理中创建一个告警规则模板并批量关联实例","product":"lightweight","gold_title":"13.6.1 创建告警规则模板","group":"alarm-hard-negative"}
+{"id":"L006","query":"查看告警规则模板的详情","product":"lightweight","gold_title":"13.6.2 查看告警规则模板","group":"alarm-hard-negative"}
+{"id":"L007","query":"编辑已有的告警规则模板","product":"lightweight","gold_title":"13.6.3 修改告警规则模板","group":"alarm-hard-negative"}
+{"id":"L008","query":"删除告警规则模板","product":"lightweight","gold_title":"13.6.4 删除告警规则模板","group":"alarm-hard-negative"}
+{"id":"L009","query":"创建一个自定义指标告警规则","product":"lightweight","gold_title":"13.5.1 创建告警规则","group":"alarm-rule"}
+{"id":"L010","query":"查询已有告警规则的信息","product":"lightweight","gold_title":"13.5.2 查看告警规则","group":"alarm-rule"}
+{"id":"L011","query":"修改一个已有告警规则","product":"lightweight","gold_title":"13.5.3 修改告警规则","group":"alarm-rule"}
+{"id":"L012","query":"移除不再使用的告警规则","product":"lightweight","gold_title":"13.5.4 删除告警规则","group":"alarm-rule"}
+{"id":"L013","query":"新增一条告警屏蔽规则","product":"lightweight","gold_title":"13.4.1 创建告警屏蔽规则","group":"alarm-shield"}
+{"id":"L014","query":"查看告警屏蔽规则的详细配置","product":"lightweight","gold_title":"13.4.2 查看告警屏蔽规则详情","group":"alarm-shield"}
+{"id":"L015","query":"更改告警屏蔽规则","product":"lightweight","gold_title":"13.4.3 修改告警屏蔽规则","group":"alarm-shield"}
+{"id":"L016","query":"删除已关闭的告警屏蔽规则","product":"lightweight","gold_title":"13.4.4 删除告警屏蔽规则","group":"alarm-shield"}
+{"id":"L017","query":"查看当前尚未恢复的实时告警","product":"lightweight","gold_title":"13.2 实时告警管理","group":"alarm"}
+{"id":"L018","query":"查询已经恢复或清除的历史告警","product":"lightweight","gold_title":"13.3 历史告警管理","group":"alarm"}
+{"id":"L019","query":"配置Syslog或HTTPS告警对接","product":"lightweight","gold_title":"13.1.3 告警对接配置","group":"alarm"}
+{"id":"L020","query":"配置平台的指标告警","product":"lightweight","gold_title":"23.9.1 指标告警配置","group":"alarm"}
+{"id":"L021","query":"在本地磁盘上安装GaussDB实例","product":"lightweight","gold_title":"1.2 在本地磁盘安装实例","group":"instance"}
+{"id":"L022","query":"把已有数据库实例纳入TPOPS管理","product":"lightweight","gold_title":"1.5 纳管实例","group":"instance"}
+{"id":"L023","query":"给实例添加备注信息","product":"lightweight","gold_title":"2.3 添加实例备注","group":"instance"}
+{"id":"L024","query":"导出实例的基本信息","product":"lightweight","gold_title":"2.4 导出实例基本信息","group":"instance"}
+{"id":"L025","query":"采集数据库实例的错误日志","product":"lightweight","gold_title":"2.7.1 采集错误日志","group":"log"}
+{"id":"L026","query":"采集实例Agent日志","product":"lightweight","gold_title":"2.7.2 采集Agent日志","group":"log"}
+{"id":"L027","query":"重新启动一个实例","product":"lightweight","gold_title":"2.10 重启实例","group":"instance"}
+{"id":"L028","query":"停止正在运行的实例","product":"lightweight","gold_title":"2.11 停止实例","group":"instance"}
+{"id":"L029","query":"启动已停止的实例","product":"lightweight","gold_title":"2.12 启动实例","group":"instance"}
+{"id":"L030","query":"修复发生故障的数据库节点","product":"lightweight","gold_title":"3.15.1 节点修复","acceptable_targets":["3.15.1 节点修复","18.2.4 节点修复"],"ambiguity":"multi_target","group":"node"}
+{"id":"L031","query":"替换非透明多写实例中的节点","product":"lightweight","gold_title":"3.15.2 节点替换","group":"node"}
+{"id":"L032","query":"扩容非透明多写实例的节点","product":"lightweight","gold_title":"3.15.3 节点扩容","group":"node"}
+{"id":"L033","query":"创建一个数据库用户账号","product":"lightweight","gold_title":"5.1.1 创建用户账号","group":"user"}
+{"id":"L034","query":"锁定或解锁数据库用户","product":"lightweight","gold_title":"5.1.3 锁定/解锁用户","group":"user"}
+{"id":"L035","query":"重置数据库用户的登录密码","product":"lightweight","gold_title":"5.1.5 重置用户密码","group":"user"}
+{"id":"L036","query":"删除数据库用户","product":"lightweight","gold_title":"5.1.6 删除用户","group":"user"}
+{"id":"L037","query":"创建实例级手动备份","product":"lightweight","gold_title":"9.3.1 创建实例级手动备份","group":"backup"}
+{"id":"L038","query":"修改实例级自动备份策略","product":"lightweight","gold_title":"9.4.1 修改实例级备份策略","group":"backup"}
+{"id":"L039","query":"删除不再需要的备份","product":"lightweight","gold_title":"9.5.4 删除备份","group":"backup"}
+{"id":"L040","query":"使用全量备份恢复实例","product":"lightweight","gold_title":"10.2.1 全量备份恢复","group":"restore"}
+{"id":"L041","query":"把实例恢复到指定时间点","product":"lightweight","gold_title":"10.2.2 恢复到指定时间点","group":"restore"}
+{"id":"L042","query":"修改数据库实例参数","product":"lightweight","gold_title":"11.1 修改实例参数","group":"parameter"}
+{"id":"L043","query":"创建一个自定义数据库参数模板","product":"lightweight","gold_title":"11.3.2 创建参数模板","group":"parameter"}
+{"id":"L044","query":"把参数模板应用到实例","product":"lightweight","gold_title":"11.3.3 应用参数模板","group":"parameter"}
+{"id":"L045","query":"比较两个参数模板的差异","product":"lightweight","gold_title":"11.3.5 比较参数模板","group":"parameter"}
+{"id":"L046","query":"新增一个IP地址白名单","product":"lightweight","gold_title":"17.1.2 新增IP地址白名单","group":"security"}
+{"id":"L047","query":"删除IP地址白名单","product":"lightweight","gold_title":"17.1.3 删除IP地址白名单","group":"security"}
+{"id":"L048","query":"上传平台使用的SSL证书","product":"lightweight","gold_title":"21.5.1.1 上传SSL证书","group":"certificate"}
+{"id":"L049","query":"创建一个TPOPS平台用户","product":"lightweight","gold_title":"23.7.1.1 创建用户","group":"platform-user"}
+{"id":"L050","query":"终止一个活跃的平台用户会话","product":"lightweight","gold_title":"23.7.4.2 终止活跃用户会话","group":"platform-user"}
+{"id":"P001","query":"在公有云购买一个GaussDB实例","product":"public-cloud","gold_title":"3 购买GaussDB实例","group":"instance"}
+{"id":"P002","query":"通过DAS连接公有云GaussDB实例","product":"public-cloud","gold_title":"4.2 通过数据管理服务DAS连接实例","group":"connect"}
+{"id":"P003","query":"使用Navicat连接GaussDB","product":"public-cloud","gold_title":"4.4 通过Navicat连接实例","group":"connect"}
+{"id":"P004","query":"在公有云控制台创建数据库用户","product":"public-cloud","gold_title":"6.3 创建GaussDB数据库用户","group":"user"}
+{"id":"P005","query":"给公有云实例绑定弹性公网IP","product":"public-cloud","gold_title":"7.5 绑定和解绑GaussDB实例弹性公网IP","group":"network"}
+{"id":"P006","query":"停止公有云GaussDB实例","product":"public-cloud","gold_title":"7.10 停止GaussDB实例","group":"instance"}
+{"id":"P007","query":"删除按需计费的GaussDB实例","product":"public-cloud","gold_title":"7.13 删除GaussDB按需实例","group":"instance"}
+{"id":"P008","query":"调整公有云实例CPU和内存规格","product":"public-cloud","gold_title":"8.5 变更GaussDB实例的CPU和内存规格","group":"instance"}
+{"id":"P009","query":"让公有云实例磁盘自动扩容","product":"public-cloud","gold_title":"8.12.4 自动扩容实例磁盘","group":"instance"}
+{"id":"P010","query":"创建公有云实例级手动备份","product":"public-cloud","gold_title":"12.2.3 创建GaussDB实例级手动备份","group":"backup"}
+{"id":"P011","query":"下载公有云GaussDB备份文件","product":"public-cloud","gold_title":"12.3.1 下载GaussDB备份文件","group":"backup"}
+{"id":"P012","query":"将公有云实例恢复到指定时间点","product":"public-cloud","gold_title":"13.4 恢复GaussDB实例到指定时间点","group":"restore"}
+{"id":"P013","query":"创建公有云GaussDB自定义参数模板","product":"public-cloud","gold_title":"15.5 创建GaussDB自定义参数模板","group":"parameter"}
+{"id":"P014","query":"为公有云GaussDB实例创建告警规则","product":"public-cloud","gold_title":"16.4 创建GaussDB实例告警规则","group":"alarm-hard-negative"}
+{"id":"P015","query":"下载公有云GaussDB错误日志和慢日志","product":"public-cloud","gold_title":"17.1 下载GaussDB错误日志和慢日志","group":"log"}
+{"id":"H001","query":"在HCS上创建GaussDB实例","product":"hcs","gold_title":"2.1 创建GaussDB实例","group":"instance"}
+{"id":"H002","query":"用gsql连接HCS GaussDB实例","product":"hcs","gold_title":"2.2.3 通过gsql连接实例","group":"connect"}
+{"id":"H003","query":"创建HCS GaussDB数据库用户","product":"hcs","gold_title":"2.3.2 创建GaussDB数据库用户","group":"user"}
+{"id":"H004","query":"重置HCS数据库用户账号密码","product":"hcs","gold_title":"2.3.3.2 重置用户账号密码","group":"user"}
+{"id":"H005","query":"为HCS实例配置安全组规则","product":"hcs","gold_title":"2.4.2 设置GaussDB实例安全组规则","group":"security"}
+{"id":"H006","query":"重建HCS GaussDB实例","product":"hcs","gold_title":"2.4.11 重建GaussDB实例","group":"instance"}
+{"id":"H007","query":"扩容HCS GaussDB节点","product":"hcs","gold_title":"2.4.14 扩容GaussDB节点","group":"node"}
+{"id":"H008","query":"修改HCS GaussDB实例名称","product":"hcs","gold_title":"2.5.1 修改GaussDB实例名称","group":"instance"}
+{"id":"H009","query":"给HCS实例设置自动备份策略","product":"hcs","gold_title":"2.8.2.2 设置GaussDB实例级自动备份策略","group":"backup"}
+{"id":"H010","query":"从备份文件恢复HCS GaussDB实例","product":"hcs","gold_title":"2.9.2 通过备份文件恢复GaussDB实例","group":"restore"}
+{"id":"H011","query":"重置HCS实例管理员密码","product":"hcs","gold_title":"2.10.1 重置GaussDB实例管理员密码","group":"security"}
+{"id":"H012","query":"创建HCS GaussDB自定义参数模板","product":"hcs","gold_title":"2.11.4 创建GaussDB自定义参数模板","group":"parameter"}
+{"id":"H013","query":"查看HCS GaussDB监控指标","product":"hcs","gold_title":"2.12.2 查看监控指标","group":"monitor"}
+{"id":"H014","query":"创建HCS资源池","product":"hcs","gold_title":"2.14.3.1 创建资源池","group":"resource-pool"}
+{"id":"H015","query":"下载HCS GaussDB错误日志和慢日志","product":"hcs","gold_title":"2.19.2 下载GaussDB错误日志和慢日志","group":"log"}

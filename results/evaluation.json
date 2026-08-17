@@ -1,0 +1,1128 @@
+{
+  "intent_count": 80,
+  "runs": {
+    "bm25_filtered": {
+      "mrr@20": 0.7563,
+      "hit@1": 0.6375,
+      "hit@3": 0.875,
+      "hit@5": 0.9,
+      "hit@10": 0.9375,
+      "hit@20": 0.9625
+    },
+    "dense_filtered": {
+      "mrr@20": 0.8285,
+      "hit@1": 0.7,
+      "hit@3": 0.975,
+      "hit@5": 1.0,
+      "hit@10": 1.0,
+      "hit@20": 1.0
+    },
+    "hybrid_filtered": {
+      "mrr@20": 0.9071,
+      "hit@1": 0.85,
+      "hit@3": 0.95,
+      "hit@5": 0.975,
+      "hit@10": 0.9875,
+      "hit@20": 1.0
+    },
+    "resolved_filtered": {
+      "mrr@20": 1.0,
+      "hit@1": 1.0,
+      "hit@3": 1.0,
+      "hit@5": 1.0,
+      "hit@10": 1.0,
+      "hit@20": 1.0
+    },
+    "rerank_filtered": {
+      "mrr@20": 0.9094,
+      "hit@1": 0.8375,
+      "hit@3": 0.9875,
+      "hit@5": 1.0,
+      "hit@10": 1.0,
+      "hit@20": 1.0
+    },
+    "bm25_unfiltered": {
+      "mrr@20": 0.6237,
+      "hit@1": 0.475,
+      "hit@3": 0.7125,
+      "hit@5": 0.8625,
+      "hit@10": 0.9125,
+      "hit@20": 0.95
+    },
+    "dense_unfiltered": {
+      "mrr@20": 0.7467,
+      "hit@1": 0.5875,
+      "hit@3": 0.9,
+      "hit@5": 0.95,
+      "hit@10": 0.9875,
+      "hit@20": 0.9875
+    },
+    "hybrid_unfiltered": {
+      "mrr@20": 0.7985,
+      "hit@1": 0.6625,
+      "hit@3": 0.925,
+      "hit@5": 0.9625,
+      "hit@10": 0.975,
+      "hit@20": 1.0
+    },
+    "resolved_unfiltered": {
+      "mrr@20": 0.8681,
+      "hit@1": 0.775,
+      "hit@3": 0.9625,
+      "hit@5": 0.975,
+      "hit@10": 1.0,
+      "hit@20": 1.0
+    }
+  },
+  "decision": {
+    "multi_target_count": 1,
+    "ambiguity_recall": 1.0,
+    "false_ambiguity_rate": 0.0
+  },
+  "groups": {
+    "bm25_filtered": {
+      "alarm": {
+        "count": 4,
+        "mrr@20": 0.875,
+        "hit@1": 0.75,
+        "hit@5": 1.0
+      },
+      "alarm-hard-negative": {
+        "count": 5,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "alarm-rule": {
+        "count": 4,
+        "mrr@20": 0.7083,
+        "hit@1": 0.5,
+        "hit@5": 1.0
+      },
+      "alarm-shield": {
+        "count": 4,
+        "mrr@20": 0.8333,
+        "hit@1": 0.75,
+        "hit@5": 1.0
+      },
+      "alarm-template": {
+        "count": 4,
+        "mrr@20": 0.7083,
+        "hit@1": 0.5,
+        "hit@5": 1.0
+      },
+      "backup": {
+        "count": 6,
+        "mrr@20": 0.6778,
+        "hit@1": 0.5,
+        "hit@5": 0.8333
+      },
+      "certificate": {
+        "count": 1,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "connect": {
+        "count": 3,
+        "mrr@20": 0.8333,
+        "hit@1": 0.6667,
+        "hit@5": 1.0
+      },
+      "instance": {
+        "count": 15,
+        "mrr@20": 0.6933,
+        "hit@1": 0.6,
+        "hit@5": 0.8
+      },
+      "log": {
+        "count": 4,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "monitor": {
+        "count": 1,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "network": {
+        "count": 1,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "node": {
+        "count": 4,
+        "mrr@20": 0.8,
+        "hit@1": 0.75,
+        "hit@5": 1.0
+      },
+      "parameter": {
+        "count": 6,
+        "mrr@20": 0.8333,
+        "hit@1": 0.6667,
+        "hit@5": 1.0
+      },
+      "platform-user": {
+        "count": 2,
+        "mrr@20": 0.5,
+        "hit@1": 0.5,
+        "hit@5": 0.5
+      },
+      "resource-pool": {
+        "count": 1,
+        "mrr@20": 0.5,
+        "hit@1": 0.0,
+        "hit@5": 1.0
+      },
+      "restore": {
+        "count": 4,
+        "mrr@20": 0.4792,
+        "hit@1": 0.25,
+        "hit@5": 0.75
+      },
+      "security": {
+        "count": 4,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "user": {
+        "count": 7,
+        "mrr@20": 0.4887,
+        "hit@1": 0.2857,
+        "hit@5": 0.7143
+      }
+    },
+    "dense_filtered": {
+      "alarm": {
+        "count": 4,
+        "mrr@20": 0.75,
+        "hit@1": 0.5,
+        "hit@5": 1.0
+      },
+      "alarm-hard-negative": {
+        "count": 5,
+        "mrr@20": 0.7,
+        "hit@1": 0.4,
+        "hit@5": 1.0
+      },
+      "alarm-rule": {
+        "count": 4,
+        "mrr@20": 0.7083,
+        "hit@1": 0.5,
+        "hit@5": 1.0
+      },
+      "alarm-shield": {
+        "count": 4,
+        "mrr@20": 0.7083,
+        "hit@1": 0.5,
+        "hit@5": 1.0
+      },
+      "alarm-template": {
+        "count": 4,
+        "mrr@20": 0.8333,
+        "hit@1": 0.75,
+        "hit@5": 1.0
+      },
+      "backup": {
+        "count": 6,
+        "mrr@20": 0.9167,
+        "hit@1": 0.8333,
+        "hit@5": 1.0
+      },
+      "certificate": {
+        "count": 1,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "connect": {
+        "count": 3,
+        "mrr@20": 0.7778,
+        "hit@1": 0.6667,
+        "hit@5": 1.0
+      },
+      "instance": {
+        "count": 15,
+        "mrr@20": 0.7778,
+        "hit@1": 0.6,
+        "hit@5": 1.0
+      },
+      "log": {
+        "count": 4,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "monitor": {
+        "count": 1,
+        "mrr@20": 0.5,
+        "hit@1": 0.0,
+        "hit@5": 1.0
+      },
+      "network": {
+        "count": 1,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "node": {
+        "count": 4,
+        "mrr@20": 0.6458,
+        "hit@1": 0.5,
+        "hit@5": 1.0
+      },
+      "parameter": {
+        "count": 6,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "platform-user": {
+        "count": 2,
+        "mrr@20": 0.6,
+        "hit@1": 0.5,
+        "hit@5": 1.0
+      },
+      "resource-pool": {
+        "count": 1,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "restore": {
+        "count": 4,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "security": {
+        "count": 4,
+        "mrr@20": 0.875,
+        "hit@1": 0.75,
+        "hit@5": 1.0
+      },
+      "user": {
+        "count": 7,
+        "mrr@20": 0.9286,
+        "hit@1": 0.8571,
+        "hit@5": 1.0
+      }
+    },
+    "hybrid_filtered": {
+      "alarm": {
+        "count": 4,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "alarm-hard-negative": {
+        "count": 5,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "alarm-rule": {
+        "count": 4,
+        "mrr@20": 0.875,
+        "hit@1": 0.75,
+        "hit@5": 1.0
+      },
+      "alarm-shield": {
+        "count": 4,
+        "mrr@20": 0.875,
+        "hit@1": 0.75,
+        "hit@5": 1.0
+      },
+      "alarm-template": {
+        "count": 4,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "backup": {
+        "count": 6,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "certificate": {
+        "count": 1,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "connect": {
+        "count": 3,
+        "mrr@20": 0.7778,
+        "hit@1": 0.6667,
+        "hit@5": 1.0
+      },
+      "instance": {
+        "count": 15,
+        "mrr@20": 0.8156,
+        "hit@1": 0.7333,
+        "hit@5": 0.8667
+      },
+      "log": {
+        "count": 4,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "monitor": {
+        "count": 1,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "network": {
+        "count": 1,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "node": {
+        "count": 4,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "parameter": {
+        "count": 6,
+        "mrr@20": 0.9167,
+        "hit@1": 0.8333,
+        "hit@5": 1.0
+      },
+      "platform-user": {
+        "count": 2,
+        "mrr@20": 0.625,
+        "hit@1": 0.5,
+        "hit@5": 1.0
+      },
+      "resource-pool": {
+        "count": 1,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "restore": {
+        "count": 4,
+        "mrr@20": 0.6875,
+        "hit@1": 0.5,
+        "hit@5": 1.0
+      },
+      "security": {
+        "count": 4,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "user": {
+        "count": 7,
+        "mrr@20": 0.9286,
+        "hit@1": 0.8571,
+        "hit@5": 1.0
+      }
+    },
+    "resolved_filtered": {
+      "alarm": {
+        "count": 4,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "alarm-hard-negative": {
+        "count": 5,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "alarm-rule": {
+        "count": 4,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "alarm-shield": {
+        "count": 4,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "alarm-template": {
+        "count": 4,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "backup": {
+        "count": 6,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "certificate": {
+        "count": 1,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "connect": {
+        "count": 3,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "instance": {
+        "count": 15,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "log": {
+        "count": 4,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "monitor": {
+        "count": 1,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "network": {
+        "count": 1,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "node": {
+        "count": 4,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "parameter": {
+        "count": 6,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "platform-user": {
+        "count": 2,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "resource-pool": {
+        "count": 1,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "restore": {
+        "count": 4,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "security": {
+        "count": 4,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "user": {
+        "count": 7,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      }
+    },
+    "rerank_filtered": {
+      "alarm": {
+        "count": 4,
+        "mrr@20": 0.875,
+        "hit@1": 0.75,
+        "hit@5": 1.0
+      },
+      "alarm-hard-negative": {
+        "count": 5,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "alarm-rule": {
+        "count": 4,
+        "mrr@20": 0.875,
+        "hit@1": 0.75,
+        "hit@5": 1.0
+      },
+      "alarm-shield": {
+        "count": 4,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "alarm-template": {
+        "count": 4,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "backup": {
+        "count": 6,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "certificate": {
+        "count": 1,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "connect": {
+        "count": 3,
+        "mrr@20": 0.8333,
+        "hit@1": 0.6667,
+        "hit@5": 1.0
+      },
+      "instance": {
+        "count": 15,
+        "mrr@20": 0.8333,
+        "hit@1": 0.7333,
+        "hit@5": 1.0
+      },
+      "log": {
+        "count": 4,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "monitor": {
+        "count": 1,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "network": {
+        "count": 1,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "node": {
+        "count": 4,
+        "mrr@20": 0.75,
+        "hit@1": 0.5,
+        "hit@5": 1.0
+      },
+      "parameter": {
+        "count": 6,
+        "mrr@20": 0.9167,
+        "hit@1": 0.8333,
+        "hit@5": 1.0
+      },
+      "platform-user": {
+        "count": 2,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "resource-pool": {
+        "count": 1,
+        "mrr@20": 0.5,
+        "hit@1": 0.0,
+        "hit@5": 1.0
+      },
+      "restore": {
+        "count": 4,
+        "mrr@20": 0.875,
+        "hit@1": 0.75,
+        "hit@5": 1.0
+      },
+      "security": {
+        "count": 4,
+        "mrr@20": 0.8125,
+        "hit@1": 0.75,
+        "hit@5": 1.0
+      },
+      "user": {
+        "count": 7,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      }
+    },
+    "bm25_unfiltered": {
+      "alarm": {
+        "count": 4,
+        "mrr@20": 0.875,
+        "hit@1": 0.75,
+        "hit@5": 1.0
+      },
+      "alarm-hard-negative": {
+        "count": 5,
+        "mrr@20": 0.7667,
+        "hit@1": 0.6,
+        "hit@5": 1.0
+      },
+      "alarm-rule": {
+        "count": 4,
+        "mrr@20": 0.7083,
+        "hit@1": 0.5,
+        "hit@5": 1.0
+      },
+      "alarm-shield": {
+        "count": 4,
+        "mrr@20": 0.8333,
+        "hit@1": 0.75,
+        "hit@5": 1.0
+      },
+      "alarm-template": {
+        "count": 4,
+        "mrr@20": 0.6875,
+        "hit@1": 0.5,
+        "hit@5": 1.0
+      },
+      "backup": {
+        "count": 6,
+        "mrr@20": 0.5278,
+        "hit@1": 0.3333,
+        "hit@5": 0.8333
+      },
+      "certificate": {
+        "count": 1,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "connect": {
+        "count": 3,
+        "mrr@20": 0.75,
+        "hit@1": 0.6667,
+        "hit@5": 1.0
+      },
+      "instance": {
+        "count": 15,
+        "mrr@20": 0.4813,
+        "hit@1": 0.3333,
+        "hit@5": 0.8
+      },
+      "log": {
+        "count": 4,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "monitor": {
+        "count": 1,
+        "mrr@20": 0.5,
+        "hit@1": 0.0,
+        "hit@5": 1.0
+      },
+      "network": {
+        "count": 1,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "node": {
+        "count": 4,
+        "mrr@20": 0.5694,
+        "hit@1": 0.5,
+        "hit@5": 0.5
+      },
+      "parameter": {
+        "count": 6,
+        "mrr@20": 0.4083,
+        "hit@1": 0.1667,
+        "hit@5": 1.0
+      },
+      "platform-user": {
+        "count": 2,
+        "mrr@20": 0.5,
+        "hit@1": 0.5,
+        "hit@5": 0.5
+      },
+      "resource-pool": {
+        "count": 1,
+        "mrr@20": 0.25,
+        "hit@1": 0.0,
+        "hit@5": 1.0
+      },
+      "restore": {
+        "count": 4,
+        "mrr@20": 0.4479,
+        "hit@1": 0.25,
+        "hit@5": 0.5
+      },
+      "security": {
+        "count": 4,
+        "mrr@20": 0.875,
+        "hit@1": 0.75,
+        "hit@5": 1.0
+      },
+      "user": {
+        "count": 7,
+        "mrr@20": 0.4634,
+        "hit@1": 0.2857,
+        "hit@5": 0.7143
+      }
+    },
+    "dense_unfiltered": {
+      "alarm": {
+        "count": 4,
+        "mrr@20": 0.75,
+        "hit@1": 0.5,
+        "hit@5": 1.0
+      },
+      "alarm-hard-negative": {
+        "count": 5,
+        "mrr@20": 0.7,
+        "hit@1": 0.4,
+        "hit@5": 1.0
+      },
+      "alarm-rule": {
+        "count": 4,
+        "mrr@20": 0.7083,
+        "hit@1": 0.5,
+        "hit@5": 1.0
+      },
+      "alarm-shield": {
+        "count": 4,
+        "mrr@20": 0.7083,
+        "hit@1": 0.5,
+        "hit@5": 1.0
+      },
+      "alarm-template": {
+        "count": 4,
+        "mrr@20": 0.8333,
+        "hit@1": 0.75,
+        "hit@5": 1.0
+      },
+      "backup": {
+        "count": 6,
+        "mrr@20": 0.7778,
+        "hit@1": 0.6667,
+        "hit@5": 0.8333
+      },
+      "certificate": {
+        "count": 1,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "connect": {
+        "count": 3,
+        "mrr@20": 0.75,
+        "hit@1": 0.6667,
+        "hit@5": 1.0
+      },
+      "instance": {
+        "count": 15,
+        "mrr@20": 0.7,
+        "hit@1": 0.5333,
+        "hit@5": 0.8667
+      },
+      "log": {
+        "count": 4,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "monitor": {
+        "count": 1,
+        "mrr@20": 0.2,
+        "hit@1": 0.0,
+        "hit@5": 1.0
+      },
+      "network": {
+        "count": 1,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "node": {
+        "count": 4,
+        "mrr@20": 0.6458,
+        "hit@1": 0.5,
+        "hit@5": 1.0
+      },
+      "parameter": {
+        "count": 6,
+        "mrr@20": 0.8333,
+        "hit@1": 0.8333,
+        "hit@5": 0.8333
+      },
+      "platform-user": {
+        "count": 2,
+        "mrr@20": 0.6,
+        "hit@1": 0.5,
+        "hit@5": 1.0
+      },
+      "resource-pool": {
+        "count": 1,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "restore": {
+        "count": 4,
+        "mrr@20": 0.875,
+        "hit@1": 0.75,
+        "hit@5": 1.0
+      },
+      "security": {
+        "count": 4,
+        "mrr@20": 0.75,
+        "hit@1": 0.5,
+        "hit@5": 1.0
+      },
+      "user": {
+        "count": 7,
+        "mrr@20": 0.619,
+        "hit@1": 0.2857,
+        "hit@5": 1.0
+      }
+    },
+    "hybrid_unfiltered": {
+      "alarm": {
+        "count": 4,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "alarm-hard-negative": {
+        "count": 5,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "alarm-rule": {
+        "count": 4,
+        "mrr@20": 0.875,
+        "hit@1": 0.75,
+        "hit@5": 1.0
+      },
+      "alarm-shield": {
+        "count": 4,
+        "mrr@20": 0.875,
+        "hit@1": 0.75,
+        "hit@5": 1.0
+      },
+      "alarm-template": {
+        "count": 4,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "backup": {
+        "count": 6,
+        "mrr@20": 0.8056,
+        "hit@1": 0.6667,
+        "hit@5": 1.0
+      },
+      "certificate": {
+        "count": 1,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "connect": {
+        "count": 3,
+        "mrr@20": 0.75,
+        "hit@1": 0.6667,
+        "hit@5": 1.0
+      },
+      "instance": {
+        "count": 15,
+        "mrr@20": 0.6978,
+        "hit@1": 0.5333,
+        "hit@5": 0.8667
+      },
+      "log": {
+        "count": 4,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "monitor": {
+        "count": 1,
+        "mrr@20": 0.5,
+        "hit@1": 0.0,
+        "hit@5": 1.0
+      },
+      "network": {
+        "count": 1,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "node": {
+        "count": 4,
+        "mrr@20": 0.875,
+        "hit@1": 0.75,
+        "hit@5": 1.0
+      },
+      "parameter": {
+        "count": 6,
+        "mrr@20": 0.6111,
+        "hit@1": 0.3333,
+        "hit@5": 0.8333
+      },
+      "platform-user": {
+        "count": 2,
+        "mrr@20": 0.625,
+        "hit@1": 0.5,
+        "hit@5": 1.0
+      },
+      "resource-pool": {
+        "count": 1,
+        "mrr@20": 0.5,
+        "hit@1": 0.0,
+        "hit@5": 1.0
+      },
+      "restore": {
+        "count": 4,
+        "mrr@20": 0.6458,
+        "hit@1": 0.5,
+        "hit@5": 1.0
+      },
+      "security": {
+        "count": 4,
+        "mrr@20": 0.875,
+        "hit@1": 0.75,
+        "hit@5": 1.0
+      },
+      "user": {
+        "count": 7,
+        "mrr@20": 0.6905,
+        "hit@1": 0.4286,
+        "hit@5": 1.0
+      }
+    },
+    "resolved_unfiltered": {
+      "alarm": {
+        "count": 4,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "alarm-hard-negative": {
+        "count": 5,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "alarm-rule": {
+        "count": 4,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "alarm-shield": {
+        "count": 4,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "alarm-template": {
+        "count": 4,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "backup": {
+        "count": 6,
+        "mrr@20": 0.9167,
+        "hit@1": 0.8333,
+        "hit@5": 1.0
+      },
+      "certificate": {
+        "count": 1,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "connect": {
+        "count": 3,
+        "mrr@20": 0.7778,
+        "hit@1": 0.6667,
+        "hit@5": 1.0
+      },
+      "instance": {
+        "count": 15,
+        "mrr@20": 0.78,
+        "hit@1": 0.6667,
+        "hit@5": 0.8667
+      },
+      "log": {
+        "count": 4,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "monitor": {
+        "count": 1,
+        "mrr@20": 0.25,
+        "hit@1": 0.0,
+        "hit@5": 1.0
+      },
+      "network": {
+        "count": 1,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "node": {
+        "count": 4,
+        "mrr@20": 0.875,
+        "hit@1": 0.75,
+        "hit@5": 1.0
+      },
+      "parameter": {
+        "count": 6,
+        "mrr@20": 0.6944,
+        "hit@1": 0.5,
+        "hit@5": 1.0
+      },
+      "platform-user": {
+        "count": 2,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "resource-pool": {
+        "count": 1,
+        "mrr@20": 1.0,
+        "hit@1": 1.0,
+        "hit@5": 1.0
+      },
+      "restore": {
+        "count": 4,
+        "mrr@20": 0.875,
+        "hit@1": 0.75,
+        "hit@5": 1.0
+      },
+      "security": {
+        "count": 4,
+        "mrr@20": 0.75,
+        "hit@1": 0.5,
+        "hit@5": 1.0
+      },
+      "user": {
+        "count": 7,
+        "mrr@20": 0.7857,
+        "hit@1": 0.5714,
+        "hit@5": 1.0
+      }
+    }
+  }
+}

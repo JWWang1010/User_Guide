@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "proposal_id": "replace-with-unique-id",
+  "baseline_id": "rag-2026-08-12-evidence-trace-v3",
+  "status": "draft",
+  "trigger": {
+    "intent": "replace with the failing intent",
+    "product": "lightweight",
+    "artifact_refs": ["skill_lab/artifacts/replace-with-run.json"]
+  },
+  "diagnosis": {
+    "failure_type": "skill-instruction",
+    "root_cause": "replace with an evidence-backed root cause",
+    "evidence_refs": ["skill_lab/artifacts/replace-with-run.json"]
+  },
+  "changes": [
+    {
+      "file": "skills/gaussdb-ui-test/SKILL.md",
+      "rationale": "replace with the smallest change that addresses the cause",
+      "risk": "low"
+    }
+  ],
+  "new_regression_cases": [
+    {
+      "id": "replace-with-case-id",
+      "intent": "replace with a reproduction intent",
+      "expected": "replace with observable pass criteria"
+    }
+  ],
+  "reports": {
+    "before": "skill_lab/artifacts/replace-with-before.json",
+    "after": "skill_lab/artifacts/replace-with-after.json"
+  }
+}

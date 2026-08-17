@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "change-proposal.schema.json",
+  "title": "GaussDB UI Test Skill Change Proposal",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "proposal_id",
+    "baseline_id",
+    "status",
+    "trigger",
+    "diagnosis",
+    "changes",
+    "new_regression_cases",
+    "reports"
+  ],
+  "properties": {
+    "schema_version": {"const": "1.0"},
+    "proposal_id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]{2,63}$"},
+    "baseline_id": {"type": "string", "minLength": 1},
+    "status": {"enum": ["draft", "local_pass", "accept", "reject"]},
+    "trigger": {
+      "type": "object",
+      "required": ["intent", "product", "artifact_refs"],
+      "properties": {
+        "intent": {"type": "string", "minLength": 1},
+        "product": {"enum": ["lightweight", "public-cloud", "hcs"]},
+        "artifact_refs": {"type": "array", "minItems": 1, "items": {"type": "string"}}
+      }
+    },
+    "diagnosis": {
+      "type": "object",
+      "required": ["failure_type", "root_cause", "evidence_refs"],
+      "properties": {
+        "failure_type": {"enum": ["retrieval", "evidence", "generation", "execution", "environment", "skill-instruction"]},
+        "root_cause": {"type": "string", "minLength": 10},
+        "evidence_refs": {"type": "array", "minItems": 1, "items": {"type": "string"}}
+      }
+    },
+    "changes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["file", "rationale", "risk"],
+        "properties": {
+          "file": {"type": "string", "minLength": 1},
+          "rationale": {"type": "string", "minLength": 1},
+          "risk": {"enum": ["low", "medium", "high"]}
+        }
+      }
+    },
+    "new_regression_cases": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "intent", "expected"],
+        "properties": {
+          "id": {"type": "string", "minLength": 1},
+          "intent": {"type": "string", "minLength": 1},
+          "expected": {"type": "string", "minLength": 1}
+        }
+      }
+    },
+    "reports": {
+      "type": "object",
+      "required": ["before", "after"],
+      "properties": {
+        "before": {"type": "string", "minLength": 1},
+        "after": {"type": "string", "minLength": 1}
+      }
+    }
+  },
+  "additionalProperties": false
+}
