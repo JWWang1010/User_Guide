@@ -7,6 +7,12 @@ description: Retrieve traceable GaussDB user-guide evidence for UI testing and i
 
 Ground every decision in the local RAG evidence package. Keep retrieval, skill optimization, and future test generation as separate stages.
 
+## Portable boundary
+
+Treat the entire Git repository as the portable unit. This Skill is the canonical workflow, but it is not standalone: it requires `rag_harness/`, `eval/`, `skill_lab/`, `schemas/`, `text_case_framework/`, and `requirements.txt`. Read `portable-package.json` when installing or handing the project to another agent.
+
+Supply the three user-guide PDFs separately under `用户指南/`. Rebuild ignored SQLite and FAISS artifacts after cloning. Never present a copied `skills/gaussdb-ui-test/` directory as a complete installation.
+
 ## Resolve an intent
 
 Run from the repository root:

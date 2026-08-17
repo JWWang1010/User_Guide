@@ -2,6 +2,20 @@
 
 当前阶段只负责把简单 UI 测试意图转换为可追溯的用户指南证据包，不生成文本用例，也不运行 Playwright。
 
+## 可移植边界
+
+**整个 Git 仓库才是可移植包，`SKILL.md` 只是 Agent 入口。** 不要单独复制 `skills/gaussdb-ui-test/` 或 `.claude/skills/gaussdb-ui-test/`，因为运行和自优化还依赖检索代码、评测集、Schema、门禁及文本用例接口。
+
+`portable-package.json` 是机器可读的包清单；`CLAUDE.md` 负责把 Claude Code 路由到项目 Skill；`.claude/skills/gaussdb-ui-test/SKILL.md` 是 Claude Code 的薄发现入口，规范工作流仍以 `skills/gaussdb-ui-test/SKILL.md` 为唯一来源。
+
+迁移步骤：
+
+1. 克隆整个仓库并固定到一个已验证提交或版本标签。
+2. 单独提供清单中的三份用户指南 PDF 到 `用户指南/`。
+3. 创建虚拟环境、安装 `requirements.txt`。
+4. 执行 `python -m rag_harness all` 重建未跟踪的 SQLite/FAISS 产物。
+5. 运行 `python -m unittest discover -s tests -v`，确认仓库级契约完整。
+
 ## 架构
 
 1. 按 PDF 目录层级和页内标题边界读取到下一标题，逐页切分并保留 chunk/章节页码，写入 SQLite；不对长章节设置固定页数截断。
@@ -82,7 +96,7 @@ Agent 应优先调用 `evidence`，并遵循以下规则：
 
 ## Skill 与文本用例框架
 
-- `skills/gaussdb-ui-test/`：可移植的 Agent Skill，以及变更和评测门禁说明。
+- `skills/gaussdb-ui-test/`：规范 Agent 工作流；它是仓库可移植包的一部分，不是独立安装包。
 - `skill_lab/`：Skill 基线、变更协议、门禁配置和回归资产；不属于运行时提示词。
 - `text_case_framework/`：将简单意图、测试因子和 RAG 证据交给已有 Claude Code/外部 API 生成器的薄接口。
 - `schemas/`：生成请求和丰富文本用例的 JSON Schema。
